@@ -508,7 +508,7 @@ server.registerTool(
             const pageObjectPath = await fileManager.createPageObject(workspaceRoot, url, pageObjectMeta)
             return {
                 content: [
-                    { type: 'text', text: `✅ File created successfully:\n\n📄 Page Object: ${pageObjectPath}\n📋 Index File: ${indexPath}\n\nWorkspace detected: ${workspaceRoot}\n\nNow you can import the page object in your tests using:\nimport { ${pageObjectMeta.className} } from '../pages/${pageObjectMeta.featureName}'` }
+                    { type: 'text', text: `✅ File created successfully:\n\n📄 Page Object: ${pageObjectPath}\n\n\nWorkspace detected: ${workspaceRoot}\n\nNow you can import the page object in your tests using:\nimport { ${pageObjectMeta.className} } from '../pages/${pageObjectMeta.featureName}'` }
                 ]
             }
         } catch (error) {
